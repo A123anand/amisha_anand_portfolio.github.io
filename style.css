@@ -3,3 +3,13 @@ h1{
     color: navy; 
     font-family:Verdana, sans-serif;
 }
+h2{
+    text-align: center;
+    color: navy;
+    font-family: Arial, sans-serif;
+}
+p{
+    text-align: center;
+    color: navy;
+    font-family: helvetica, sans-serif;
+}
