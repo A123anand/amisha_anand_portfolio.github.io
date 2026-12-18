@@ -331,15 +331,15 @@ footer a {
   margin: 0 auto;
   padding: 0 1rem;
 }
-/* .image-container:last-child {
+.image-container:last-child {
   grid-column: 1 / -1;
   justify-self: center;
   width: calc((100% - 24px) / 2);
-} */
+}
 
 @media (max-width: 600px) {
   .cloud-grid { grid-template-columns: 1.5fr; }
-  /* .image-container:last-child { width: 100%; } */
+  .image-container:last-child { width: 100%; }
 }
 
 a.image-container {
