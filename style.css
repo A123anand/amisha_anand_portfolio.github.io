@@ -59,7 +59,12 @@ body {
 font-family: var(--font-primary);
 line-height: 1.6;
 background-color: var(--color-background);
-color: var(--color-text-dark);
+margin: 0;
+      min-height: 100vh; /* Ensures full viewport height */
+      /* Fallback solid color for older browsers */
+      background-color: #29006b; 
+      /* Top-to-bottom gradient (default) */
+      background-image: linear-gradient(#29006b, #9198e5);
 padding: var(--spacing-xl);
 }
 
@@ -76,11 +81,12 @@ font-style: normal;
 font-size: 2rem;
 font-weight: 600;
 margin-bottom: var(--spacing-md);
-color: var(--color-secondary);
+color: var(--color-neutral);
 }
 
 h1 {
 font-family: "Potta One", sans-serif;
+
 font-weight: 400;
 font-style: normal;
 font-size: 3rem;
@@ -105,7 +111,7 @@ font-weight: 400;
 font-style: normal;
 font-size: 1rem;
 margin-bottom: var(--spacing-md);
-color: var(--color-primary);
+color: white;
 }
 
 p {
@@ -202,6 +208,7 @@ display: grid;
 
 .home-button {
   position: fixed;
+  
   top: 20px;
   left: 24px;
   font-family: "gotham", sans-serif;
@@ -213,34 +220,120 @@ display: grid;
   gap: var(--spacing-sm); 
   border-radius: 0 0 var(--radius-md) 0;
   text-decoration: none;
-  color: var(--color-accent);
+  color: white;
   z-index: 1000;
 }
-.home-button:hover { text-decoration: underline; }
+.home-button:hover { text-decoration: underline;
+text-decoration-color: var(--color-highlight); }
 
 footer,
 footer a {
   font-family: "gotham", sans-serif;
   font-weight: 700;
 }
+.socials:click {
+  color: var(--color-highlight);
+}
 .about-me {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: var(--spacing-xl);
-  align-items: center;      /* centers text vertically next to the photo */
+  align-items: center;     
   max-width: 1000px;
-  margin: 6rem auto 0;      /* 6rem pushes everything down below your name */
+  margin: 6rem auto 0;   
   padding: 0 1rem;
 }
+.contact{
+    display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-xl);
+  align-items: center;    
+  max-width: 1000px;
+  margin: 6rem auto 0;    
+  padding: 0 1rem;
 
+}
 .about-me img {
   width: 100%;
   max-width: 320px;
-  justify-self: center;     /* centers the photo in its column */
+  justify-self: center;    
 }
 
 .about-me p {
   text-align: center;
   max-width: 420px;
   justify-self: center;
+}
+
+.image-container {
+  position: relative;
+  display: grid; 
+}
+
+.image-container img {
+  grid-area: 1 / 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  /* width: 50%;
+  height: 50%; */
+
+}
+
+.overlay-text {
+  grid-area: 1 / 1;
+  place-self: center;
+  color:#ffcb8d;
+  font-family: "Black Han Sans", sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;  
+/* background: rgba(34, 56, 67, .45); */
+  padding: .25rem .75rem;
+  border-radius: var(--radius-md);
+  /* text-shadow: none; */
+  text-shadow: 2px 2px 4px rgb(0, 0, 0); 
+}
+
+.cloud-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg); padding: 0 var(--spacing-md);
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+/* .image-container:last-child {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: calc((100% - 24px) / 2);
+} */
+
+@media (max-width: 600px) {
+  .cloud-grid { grid-template-columns: 1.5fr; }
+  /* .image-container:last-child { width: 100%; } */
+}
+
+a.image-container {
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease;
+}
+
+a.image-container:hover {
+  transform: scale(1.05);
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md);
+  background-color: var(--color-primary);
+  color: var(--color-text-light);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
 }
