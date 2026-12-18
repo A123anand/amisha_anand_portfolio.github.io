@@ -98,11 +98,11 @@ color: white;
 h3 {
 font-family: "Gotham", sans-serif;
 font-weight: 400;
-font-style: normal;
+font-style: bold;
 font-size: 1.5rem;
 font-weight: 500;
 margin-bottom: var(--spacing-sm);
-color: var(--color-accent);
+color: var(--color-secondary);
 }
 
 .body-text {
@@ -120,12 +120,20 @@ font-weight: 400;
 font-style: normal;
 font-size: 1rem;
 margin-bottom: var(--spacing-md);
-color: var(--color-primary);
+color: #5d2d37;
 }
 
 .small-text {
 font-size: 0.75rem;
 color: var(--color-primary);
+}
+li{
+  font-family: "lato", sans-serif;
+font-weight: 400;
+font-style: normal;
+font-size: 1rem;
+margin-bottom: var(--spacing-md);
+color: #5d2d37;
 }
 
 /* Color Palette Section */
@@ -377,3 +385,27 @@ footer a:hover {
   max-width: 600px;
   margin: 5rem auto 2rem;   /* clears the fixed header */
 }
+
+
+
+.proj_grid {
+  display: grid;
+  grid-template-columns: 1fr;   /* one card per row */
+  gap: 2rem;                    /* the purple space between cards */
+  max-width: 1000px;
+  margin: 2rem auto;
+}
+.project-card {
+  display: block;
+  min-height: 190px;
+  padding: 1.5rem;
+  background: var(--color-highlight);   /* your peach #ffcb8d */
+  border: 1.5px solid #000;
+  min-width: 300px;
+  border-radius: var(--radius-lg);
+  /* box-shadow: 0 4px 6px rgba(0,0,0,.35); */
+  color: var(--color-primary);
+  text-decoration: none;
+  /* transition: transform .2s ease; */
+}
+/* .project-card:hover { transform: scale(1.02); } */
