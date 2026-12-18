@@ -231,16 +231,13 @@ footer a {
   font-family: "gotham", sans-serif;
   font-weight: 700;
 }
-.socials:click {
-  color: var(--color-highlight);
-}
 .about-me {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: var(--spacing-xl);
   align-items: center;     
   max-width: 1000px;
-  margin: 6rem auto 0;   
+  margin: 6rem auto 0;      /* 6rem pushes everything down below your name */
   padding: 0 1rem;
 }
 .contact{
@@ -249,7 +246,7 @@ footer a {
   gap: var(--spacing-xl);
   align-items: center;    
   max-width: 1000px;
-  margin: 6rem auto 0;    
+  margin: 6rem auto 0;      
   padding: 0 1rem;
 
 }
@@ -280,7 +277,7 @@ footer a {
 
 }
 
-.overlay-text {
+/* .overlay-text {
   grid-area: 1 / 1;
   place-self: center;
   color:#ffcb8d;
@@ -288,11 +285,20 @@ footer a {
   font-size: 24px;
   font-weight: bold;
   text-align: center;  
-/* background: rgba(34, 56, 67, .45); */
   padding: .25rem .75rem;
   border-radius: var(--radius-md);
-  /* text-shadow: none; */
   text-shadow: 2px 2px 4px rgb(0, 0, 0); 
+} */
+.overlay-text {
+  grid-area: 1 / 1;
+  place-self: center;
+  color: var(--color-primary);          /* #29006b */
+  font-family: "Black Han Sans", sans-serif;
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  letter-spacing: 0.08em;
+  text-align: center;
+  padding: .25rem .75rem;
+  text-shadow: 0 0 8px rgba(255,255,255,.9), 0 0 2px #fff;
 }
 
 .cloud-grid {
@@ -336,4 +342,20 @@ a.image-container:hover {
   left: 0;
   width: 100%;
   z-index: 1000;
+}
+
+footer h2 {
+  color: var(--color-highlight);  
+  font-family: "gotham", sans-serif;
+  font-size: 1.5rem;
+}
+footer a {
+  color: white;
+  display: block;
+  margin-bottom: .4rem;
+  text-decoration: none;
+}
+footer a:hover {
+  color: var(--color-highlight);
+  text-decoration: underline;
 }
