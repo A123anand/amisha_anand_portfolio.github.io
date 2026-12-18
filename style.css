@@ -409,3 +409,12 @@ footer a:hover {
   /* transition: transform .2s ease; */
 }
 /* .project-card:hover { transform: scale(1.02); } */
+
+.Bgrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-lg); padding: 0 var(--spacing-md);
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
