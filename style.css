@@ -1,6 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Lato:wght@400;700&family=Montserrat&family=Oswald:wght@500;700&family=Racing+Sans+One&display=swap');:root {
+  /* Color Palette - 5 Core Colors */
+  --color-primary: #29006B;       
+  --color-secondary: #35779D; 
+  --color-neutral: #BC5812;
+  --color-accent: #5D2D37;     
+  --color-highlight: #FFCB8D;  
+
+  /* Derived Colors for Flexibility */
+  --color-background: color-mix(in srgb, var(--color-neutral) 10%, white);
+  --color-text-dark: var(--color-neutral);
+  --color-text-light: var(--color-highlight);
+
+  /* Typography */
+  --font-primary: 'Racing Sans One', -apple-system, BlinkMacSystemFont, sans-serif;
+
+
+  /* Spacing System */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}
+.homepage {
+  background-color: var(--color-accent);
+  position: relative;
+   padding-top: var(--spacing-xs); 
+}
 h1{
     text-align: center; 
-    color: navy; 
+    color: var(--color-accent);; 
     font-family:Verdana, sans-serif;
 }
 h2{
@@ -13,3 +47,10 @@ p{
     color: navy;
     font-family: helvetica, sans-serif;
 }
+.about-me{
+    display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg); padding: 0 var(--spacing-md);
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1rem;}
