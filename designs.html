@@ -16,6 +16,25 @@
     max-width: 100%;
     height: auto;
   }
+.project-grid.mini-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 2rem auto;
+  align-items: stretch;
+}
+.mini-cards .project-card {
+  display: flex;
+  flex-direction: column;
+}
+.mini-cards .project-card a { margin-top: auto; }
+  .designs .card-media img {
+  max-height: 500px;
+  object-fit: contain;
+}
+.designs .project-card { align-items: center; }
+.designs .project-card:nth-child(even) .card-text { order: 2; }
 </style>
 <body>
     <header class="site-header">
@@ -32,15 +51,19 @@
     <div class="overlay-textH">DESIGNS</div>
 </div>
 
-<div class="project-grid">
-  
+<!-- <div class="project-grid"> -->
+<div class="project-grid designs">
   <div class="project-card" >
+    <div class="card-text">
     <h3 style="text-align: center;">REDESIGNING THE BTU WEBSITE</h3>
     <p>As a class, we were tasked with redesigning the BTU website to improve its user experience and visual appeal.</p>
-    <div style="text-align: center;">
-    <a href="https://sites.google.com/view/btu-lab/help-us-blow-things-up" target="_blank">Original BTU Website</a>
-    <a href="https://a123anand.github.io/fa26-2200-midterm/" target="_blank">Redesigned Website</a>
+        <a href="https://sites.google.com/view/btu-lab/help-us-blow-things-up" target="_blank">Original BTU Website</a><br>
+    <a href="https://a123anand.github.io/fa26-2200-midterm/" target="_blank">Redesigned Website</a><br>
     <a href="https://github.com/A123anand/fa26-2200-midterm" target="_blank">GitHub Repository</a>
+    </div>
+    
+    <div class="card-media"style="text-align: center;">
+
     <img class="center-img" src="ASSETS/designA/Screenshot 2026-12-18 155634.png" alt="BTU Website Redesign" height="1400" width="1200">
 </div>  
 </div>
@@ -48,11 +71,16 @@
 
   <!-- above are webdev projects -->
 <div class="project-card">
+  <div class="card-text">
     <h3 style="text-align: center;">BOOK COVER REDESIGN - "THE GIVER"</h3>
     <p>A design project product where I was tasked with designing a book cover based on a book I had read in the Swiss International Style. I chose the book, "The Giver", by Lois Lowry. </p>
+    </div>
+    <div class="card-media">
     <img class="center-img" src="ASSETS/designA/Amisha Anand - final book cover-for-portfolio.jpg" alt="The Giver Book Cover Redesign" height="1400" width="1200">
   </div>
+  </div>
   <div class="project-card">
+    <div class="card-text">
     <h3 style="text-align: center;">MOVIE POSTER DESIGN</h3>
     <p>This is a mini project from a design class, which asked us to make a movie poster layout with a synopsis.</p>
 
@@ -62,16 +90,70 @@ Genre: Science Fiction<br></p>
     <p style="font-weight: bold;">
 Synopsis:</p><p>
 Only a few were born with this power; a few lab rabbits that bit some children on a field trip started a whole new type of person. It's been a century, with a new society built around people with a new power. Some have enhanced taste, some have enhanced speed, and some are in the shadows, able to avoid society as a whole. There is not much done to study this phenomenon, but we do know they die earlier than the average human, and they have a slightly different perspective on survival. Scientists have tried to study these ‘Hopper Humans’, as they like to call them, but have not made a breakthrough. This story follows one person, just one. How a simple girl, with a bright future, gets left behind by society with a new body and new powers, and how she always slips through the side window, leaving it slightly ajar at the scene of all her crimes.</p>
-    
+    </div>
+    <div class="card-media">
     <img class="center-img" src="ASSETS/designA/SIde Window.jpg" alt="Movie Poster Design" height="800" width="600">
+    </div>
   </div>
 
   <div class="project-card">
+    <div class="card-text">
     <h3 style="text-align: center;">WHERE NEXT?</h3>
     <p>This poster was created for the class "Pathway to Space" to promote awareness and interest in space exploration. </p>
-    <img class="center-img" src="ASSETS/designA/wherenext.JPG" alt="Where Next Poster" height="800" width="600">
+    </div>
+    <div class="card-media">
+    <img class="center-img" src="ASSETS/designA/wherenext.JPG" alt="Where Next Poster" height="400" width="300">
+  </div></div>
+
+
+<div class="project-card">
+  <div class="card-text">
+    <h3 style="text-align: center;">CERAMIC WIND TURBINES</h3>
+    <p>Built, designed, and tested a ceramic wind turbine that  have spinning blades when a force was acted upon them. This ceramic turbine is a part of a large class sculpture project at Jones College Prep. This class project was a miniature town with many different aspects of the town built by all students in the class. This artwork is a depiction of two wind turbines that spin when wind hits them. During this project, I learned how to mold and shape clay quickly and accurately in a timely way before the clay dried and was fired in the kiln. The second key learning was to scale two-dimensional drawings into three-dimensional shapes. I also learned how to design objects with functional proportions so that the turbines could actually spin and appear in asymmetrical balance with each other. </p>
+    </div>
+    <div class="card-media">
+    <div class="cloud-grid">
+    <img class="center-img" src="ASSETS/designA/ceramics/front.png" alt="Ceramic Wind Turbines" height="800" width="600">
+    <img class="center-img" src="ASSETS/designA/ceramics/side.png" alt="Ceramic Wind Turbines" height="800" width="600">
+</div>
+    </div>
+    </div>
+
+
+
+<div class="project-card">
+  <div class="card-text">
+    <h3 style="text-align: center;">BUS STOP DESIGN</h3>
+    <p>I designed a bus stop based on Lake Michigan. Being a Chicagoan, the lake is one of the wonders of the city, bringing so much life to hot summer days and scenery in the winter.</p>
+</div>
+  <div class="card-media">
+    <!-- <img class="center-img" src="ASSETS/designA/BUSSTOP/Screenshot 2026-12-17 195716.png" alt="Bus Stop Design" height="1400" width="1200"> -->
+    <img class="center-img" src="ASSETS/designA/BUSSTOP/Screenshot 2026-12-17 195646.png" alt="Bus Stop Design" height="800" width="600">
+
   </div>
-  <div class="project-card">
+</div>
+
+<div class="project-card">
+  <div class="card-text">
+    <h3 style="text-align: center;">SONG COVER DESIGN</h3>
+    <p>Designed an song cover for a specific song that I liked.</p>
+    <p style="font-weight: bold;">
+    Song: "Creep"<br>
+    Artist: Radiohead</p>
+  </div>
+  <div class="card-media">
+    <img class="center-img" src="ASSETS/designA/ALBUM_COVER.jpg" alt="Song Cover Design" height="800" width="600">
+  </div>
+</div>
+</div>
+<!-- <div class="project-grid"> -->
+<!--  
+<div class="cloud-grid" style="text-align: center;"> -->
+  <div class="project-grid mini-cards" style="text-align: center;">
+  <!-- above are the cards with photos -->
+  <!-- below are the cards without photos -->
+  <div class="project-card" >
+
     <h3 style="text-align: center;">NEUTRAL,PRO,CON</h3>
     <p>An project for my TEXT class. Assignment Instructions: Produce (3) 4 Slide Decks to sell any aspect of the research. Recreate a branded template for the author of each deck. Each deck is from a different author position. Pro/Con/Neutral.
 
@@ -92,26 +174,16 @@ This is an assignment at the intersection of speculative futures and storytellin
     <!-- <img src="ASSETS/AmishaAnand-PS-Animation-Lab (1).gif" alt="Description of the GIF" width="800" height="700"> -->
 </div>
 </div>
-<div class="project-card">
-    <h3 style="text-align: center;">CERAMIC WIND TURBINES</h3>
-    <p>Built, designed, and tested a ceramic wind turbine that  have spinning blades when a force was acted upon them. This ceramic turbine is a part of a large class sculpture project at Jones College Prep. This class project was a miniature town with many different aspects of the town built by all students in the class. This artwork is a depiction of two wind turbines that spin when wind hits them. During this project, I learned how to mold and shape clay quickly and accurately in a timely way before the clay dried and was fired in the kiln. The second key learning was to scale two-dimensional drawings into three-dimensional shapes. I also learned how to design objects with functional proportions so that the turbines could actually spin and appear in asymmetrical balance with each other. </p>
-    <div class="cloud-grid">
-    <img class="center-img" src="ASSETS/designA/ceramics/front.png" alt="Ceramic Wind Turbines" height="800" width="600">
-    <img class="center-img" src="ASSETS/designA/ceramics/side.png" alt="Ceramic Wind Turbines" height="800" width="600">
-</div>
-  </div>
   <div class="project-card">
     <h3 style="text-align: center;">360 Imaginative World</h3>
     <p>A 360-degree imaginative world design project. Using A-frame, I created an immersive environment to explore!</p>
     <a href="https://a123anand.github.io/aframe-starter-pack/ImageProject-03/index.html" target="_blank">Check it out!</a>
   </div>
-  <div class="project-card">
-    <h3 style="text-align: center;">SONG COVER DESIGN</h3>
-    <p>Designed an song cover for a specific song that I liked.</p>
-    <p style="font-weight: bold;">
-    Song: "Creep"<br>
-        Artist: Radiohead</p>
-    <img class="center-img" src="ASSETS/designA/ALBUM_COVER.jpg" alt="Song Cover Design" height="800" width="600">
+    <div class="project-card">
+    <h3 style="text-align: center;">360 HERBARIUM</h3>
+    <p>Designed a virtual 360° Herbarium tour for public learning and engagement. Developed skills in 360° photography, photography, scientific communication, and design/drawing.</p>
+
+    <a href="https://www.thinglink.com/scene/1687884917477737252" target="_blank">Check it out!</a>
   </div>
     <div class="project-card">
     <h3 style="text-align: center;">bool Razzmatazz?(){}</h3>
@@ -130,14 +202,7 @@ I DONT KNOW HOW BUT THEY FOUND ME </p>
 </iframe> -->
 <a href="https://drive.google.com/file/d/1trWYYYbOg2RV-FgqHFKeHhqzly3-P4kt/view?usp=sharing" target="_blank">Check it out!</a>
   </div>
-  <div class="project-card">
-    <h3 style="text-align: center;">BUS STOP DESIGN</h3>
-    <p>I designed a bus stop based on Lake Michigan. Being a Chicagoan, the lake is one of the wonders of the city, bringing so much life to hot summer days and scenery in the winter.</p>
 
-    <!-- <img class="center-img" src="ASSETS/designA/BUSSTOP/Screenshot 2026-12-17 195716.png" alt="Bus Stop Design" height="1400" width="1200"> -->
-    <img class="center-img" src="ASSETS/designA/BUSSTOP/Screenshot 2026-12-17 195646.png" alt="Bus Stop Design" height="800" width="600">
-
-  </div>
 </div>
    <footer class="contact">
     <div>
