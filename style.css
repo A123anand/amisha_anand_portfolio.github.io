@@ -356,10 +356,11 @@ a.image-container:hover {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  position: sticky;
   padding: var(--spacing-md);
   background-color: var(--color-primary);
   color: var(--color-text-light);
-  position: fixed;
+  /* position: fixed; */
   top: 0;
   left: 0;
   width: 100%;
