@@ -8,7 +8,16 @@
 </head>
 <body>
 <div class="homepage">
-
+<style>
+  .cloud-gridI {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-lg); padding: 0 var(--spacing-md);
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+</style>
 <header class="site-header">
     <a class="home-button" href="index.html"  aria-label="Amisha Portfolio home">Amisha Anand</a>
 
@@ -22,21 +31,25 @@
 </div>
 </div>
 <!-- abt me div end -->
- <div class="cloud-grid">
+ <div class="cloud-gridI">
     <a class="image-container" href="projects.html" aria-label="Link to Projects page">
-        <img src="ASSETS/clouds/clouds.png" alt=" cloud " height="600" width="500">
+        <img src="ASSETS/clouds/clouds.png" alt=" cloud that leads to the projects page" height="600" width="500">
         <div class="overlay-text">PROJECTS</div>
     </a>
     <!-- <a class="image-container" href="art.html" aria-label="Link to Art page">
         <img src="ASSETS/clouds/clouds.png" alt=" cloud " height="600" width="500">
         <div class="overlay-text">ART</div> -->
-    </a>
+    <!-- </a> -->
     <a class="image-container" href="designs.html" aria-label="Link to DESIGN page">
-        <img src="ASSETS/clouds/clouds.png" alt=" cloud " height="600" width="500">
+        <img src="ASSETS/clouds/clouds.png" alt=" cloud that leads to the design page">
         <div class="overlay-text">DESIGN</div>
     </a>
+    <a class="image-container" href="resume.html" aria-label="Link to Resume page">
+        <img src="ASSETS/clouds/clouds.png" alt=" cloud that leads to the resume page" height="600" width="500">
+        <div class="overlay-text">RESUME</div>
+    </a>
     <a class="image-container" href="marketing.html" aria-label="Link to marketing page">
-        <img src="ASSETS/clouds/clouds.png" alt=" cloud " height="600" width="500">
+        <img src="ASSETS/clouds/clouds.png" alt=" cloud that leads to the marketing page">
         <div class="overlay-text">MARKETING</div>
     </a>
 </div>
