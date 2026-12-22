@@ -511,8 +511,6 @@ footer a:hover {
   margin: 0 auto;
   padding: 0 1rem;
 }
-
-/* Targets the first child element inside .socials */
 .socials > :first-child {
   grid-column: 1 / -1;
 }
