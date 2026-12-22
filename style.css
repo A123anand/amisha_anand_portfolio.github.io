@@ -503,3 +503,16 @@ footer a:hover {
   /* background-color: #04AA6D; */
   color: white;
 }
+
+.socials {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Targets the first child element inside .socials */
+.socials > :first-child {
+  grid-column: 1 / -1;
+}
