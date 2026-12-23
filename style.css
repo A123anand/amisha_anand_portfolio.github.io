@@ -570,3 +570,7 @@ footer a:hover {
 .project-card a { color: var(--color-secondary); }
 .project-card a:hover { color: var(--color-primary); }
 .socials { grid-template-columns: 1fr 1fr; }
+body > .project-card {
+  max-width: 1000px;
+  margin: 2rem auto;
+}
