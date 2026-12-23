@@ -600,3 +600,11 @@ body > .project-card {
 }
 .about-me h1 { text-align: center; }
 .about-me p { margin-left: auto; margin-right: auto; }
+/* .glow-text {
+  color: var(--color-primary);
+  text-shadow: 
+    0 0 5px #ffffff5f,
+    0 0 10px #ffffffbd,
+    0 0 20px var(--color-highlight),
+
+} */
