@@ -280,14 +280,25 @@ footer a {
   display: grid; 
 }
 
-.image-container img {
+/* .image-container img {
   grid-area: 1 / 1;
   display: block;
   width: 100%;
   height: auto;
-  /* width: 50%;
-  height: 50%; */
 
+
+} */
+ .image-container img {
+  grid-area: 1 / 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  opacity: 0.75;
+}
+.overlay-text,
+.overlay-textH {
+  position: relative;
+  z-index: 1;
 }
 
 /* .overlay-text {
@@ -423,7 +434,12 @@ footer a:hover {
   max-width: 600px;
   margin: 5rem auto 2rem;   /* clears the fixed header */
 }
-
+.project-grid {
+  display: grid;
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 2rem auto;
+}
 .designs { grid-template-columns: 1fr; }
 
 .designs .project-card {
