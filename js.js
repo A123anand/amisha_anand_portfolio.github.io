@@ -1,7 +1,7 @@
 // image array for portfolio gallery
 const photos = [
   "ami.JPG",
-  "pics/P2.JPG",
+  "pics/P2.jpg",
   "pics/P4.JPG",
   "pics/P3.JPG",
   "pics/P5.JPG",
