@@ -348,6 +348,14 @@ footer a {
   .cloud-grid { grid-template-columns: 1.5fr; }
   .image-container:last-child { width: 100%; }
 }
+.cloud-gridI {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg);
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
 .cloud-gridI > .image-container:last-child {
   grid-column: auto;
   justify-self: stretch;
@@ -574,3 +582,5 @@ body > .project-card {
   max-width: 1000px;
   margin: 2rem auto;
 }
+.about-me h1 { text-align: center; }
+.about-me p { margin-left: auto; margin-right: auto; }
