@@ -514,3 +514,37 @@ footer a:hover {
 .socials > :first-child {
   grid-column: 1 / -1;
 }
+
+
+@media (max-width: 700px) {
+  body { padding: 1rem; }
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.5rem; }
+  h3 { font-size: 1.25rem; }
+  img { max-width: 100%; }
+
+  /* name on top, nav links centered below */
+  .site-header { flex-direction: column-reverse; padding: 0.5rem; }
+  .home-button { position: static; font-size: 1.25rem; }
+  .topnav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: 0;
+  }
+  .topnav a { padding: 10px; font-size: 15px; }
+  .page-title { margin: 1.5rem auto; }
+
+  /* side-by-side sections become one column */
+  .about-me,
+  .contact,
+  .cloud-grid,
+  .cloud-gridI,
+  .project-card .work { grid-template-columns: 1fr; }
+  .about-me, .contact { margin-top: 2rem; }
+  .cloud-grid > .image-container:last-child { width: 100%; }
+
+  /* cards */
+  .project-card { min-width: 0; padding: 1rem; }
+  body .designs .project-card:nth-child(even) .card-text { order: 0; }
+}
