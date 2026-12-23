@@ -2,19 +2,20 @@
 :root {
 /* Color Palette - 5 Core Colors */
 --color-primary: #29006b;     /* Main text color */
---color-neutral: #5d2d37;   /* Complementary Action Color */ 
---color-secondary: #bc5812;      /* Highlight / Warning Color */
---color-accent: #7372ADE7;     /* Neutral Text and Background */
---color-highlight: #ffcb8d;   /* Accent / Attention Color */
-
-/* Derived Colors for Flexibility */
 --color-background: color-mix(in srgb, var(--color-neutral) 10%, white);
+--color-neutral: #bc5812;  
+--color-secondary: #5d2d37;   
+/*--color-accent: #7372ADE7;     Neutral Text and Background */
+--color-highlight: #ffcb8d;  
+/* --color-background: color-mix(in srgb, var(--color-neutral) 10%, white); */
 --color-text-dark: var(--color-neutral);
 --color-text-light: white;
 
 /* Typography */
---font-secondary: 'Black Han Sans', sans-serif;
 --font-primary: 'Potta One', monospace;
+--font-secondary: 'Black Han Sans', sans-serif;
+--font-tertiary: 'Gotham', sans-serif;
+--font-quaternary: 'Lato', sans-serif;
 
 /* Spacing System */
 --spacing-xs: 0.25rem;
@@ -58,13 +59,13 @@ box-sizing: border-box;
 body {
 font-family: var(--font-primary);
 line-height: 1.6;
-background-color: var(--color-background);
+/* background-color: var(--color-background); */
 margin: 0;
       min-height: 100vh; /* Ensures full viewport height */
       /* Fallback solid color for older browsers */
-      background-color: #29006b; 
-      /* Top-to-bottom gradient (default) */
-      background-image: linear-gradient(#29006b, #9198e5);
+      background-color: var(--color-background);
+      /* Gradient background */
+      /* background-image: linear-gradient(#29006b, #9198e5); */
 padding: var(--spacing-xl);
 }
 
@@ -75,28 +76,29 @@ margin: 0 auto;
 
 /* Typography Styles */
 h2 {
-font-family: "Black Han Sans", sans-serif;
+font-family: var(--font-secondary);
 font-weight: 400;
 font-style: normal;
 font-size: 2rem;
 font-weight: 600;
 margin-bottom: var(--spacing-md);
-color: var(--color-neutral);
+color: var(--color-secondary);
 }
 
 h1 {
-font-family: "Potta One", sans-serif;
+font-family: var(--font-primary);
 
 font-weight: 400;
 font-style: normal;
 font-size: 3rem;
 font-weight: 700;
 margin-bottom: var(--spacing-md);
-color: white;
+color: var(--color-primary);
+/* color */
 }
 
 h3 {
-font-family: "Gotham", sans-serif;
+font-family: var(--font-tertiary);
 font-weight: 400;
 font-style: bold;
 font-size: 1.5rem;
@@ -106,21 +108,22 @@ color: var(--color-secondary);
 }
 
 .body-text {
-font-family: "lato", sans-serif;
+font-family: var(--font-quaternary);
 font-weight: 400;
 font-style: normal;
 font-size: 1rem;
 margin-bottom: var(--spacing-md);
-color: white;
+color: var(--color-primary);
 }
 
 p {
-font-family: "lato", sans-serif;
+font-family: var(--font-quaternary);
 font-weight: 400;
 font-style: normal;
 font-size: 1rem;
 margin-bottom: var(--spacing-md);
-color: #5d2d37;
+/* color: #5d2d37; */
+color: var(--color-primary);
 }
 
 .small-text {
@@ -133,7 +136,7 @@ font-weight: 400;
 font-style: normal;
 font-size: 1rem;
 margin-bottom: var(--spacing-md);
-color: #5d2d37;
+color: var(--color-primary);
 }
 
 /* Color Palette Section */
@@ -186,7 +189,9 @@ transition: color 0.3s ease, text-decoration-color 0.3s;
 .link:hover {
 color: var(--color-accent);
 text-decoration: underline;
-text-decoration-color: var(--color-highlight);
+/* text-decoration-color: var(--color-highlight);
+ */
+ color: var(--color-neutral);
 }
 
 .link:visited {
@@ -219,7 +224,7 @@ display: grid;
   
   top: 20px;
   left: 24px;
-  font-family: "gotham", sans-serif;
+  font-family: var(--font-tertiary);
   font-weight: 700;
   font-size: 1.5rem;
   text-transform: uppercase;
@@ -228,7 +233,7 @@ display: grid;
   gap: var(--spacing-sm); 
   border-radius: 0 0 var(--radius-md) 0;
   text-decoration: none;
-  color: white;
+  color: var(--color-primary);
   z-index: 1000;
 }
 .home-button:hover { text-decoration: underline;
@@ -236,7 +241,7 @@ text-decoration-color: var(--color-highlight); }
 
 footer,
 footer a {
-  font-family: "gotham", sans-serif;
+  font-family: var(--font-tertiary);
   font-weight: 700;
 }
 .about-me {
@@ -301,12 +306,13 @@ footer a {
   grid-area: 1 / 1;
   place-self: center;
   color: var(--color-primary);          /* #29006b */
-  font-family: "Black Han Sans", sans-serif;
+  font-family: var(--font-secondary);
   font-size: clamp(1.5rem, 3vw, 2.25rem);
   letter-spacing: 0.08em;
   text-align: center;
   padding: .25rem .75rem;
   text-shadow: 0 0 8px rgba(255,255,255,.9), 0 0 2px #fff;
+/* color */
 }
 
 
@@ -314,12 +320,13 @@ footer a {
   grid-area: 1 / 1;
   place-self: center;
   color: var(--color-primary);          /* #29006b */
-  font-family: "Potta One", sans-serif;
+  font-family: var(--font-primary);
   font-size: clamp(1.5rem, 3vw, 2.25rem);
   letter-spacing: 0.08em;
   text-align: center;
   padding: .25rem .75rem;
   text-shadow: 0 0 8px rgba(255,255,255,.9), 0 0 2px #fff;
+  /* color */
 }
 
 
@@ -372,28 +379,36 @@ a.image-container:hover {
   align-items: center;
   position: sticky;
   padding: var(--spacing-md);
-  background-color: var(--color-primary);
-  color: var(--color-text-light);
+  background-color: var(--color-background);
+  color: var(--color-primary);
   /* position: fixed; */
   top: 0;
   left: 0;
   width: 100%;
   z-index: 1000;
 }
+header a {
+  font-family: var(--font-tertiary);
+  font-weight: 700;
+}
 
 footer h2 {
-  color: var(--color-highlight);  
-  font-family: "gotham", sans-serif;
+  color: var(--color-secondary);
+  font-family: var(--font-tertiary);
   font-size: 1.5rem;
 }
 footer a {
-  color: white;
+  color: var(--color-primary);
   display: block;
   margin-bottom: .4rem;
   text-decoration: none;
 }
 footer a:hover {
-  color: var(--color-highlight);
+  color: var(--color-neutral);
+  text-decoration: underline;
+}
+.site-header a:hover {
+  color: var(--color-neutral);
   text-decoration: underline;
 }
 .page-title {
@@ -439,6 +454,7 @@ footer a:hover {
   padding: 1.5rem;
   background: var(--color-highlight);   /* your peach #ffcb8d */
   border: 1.5px solid #000;
+  /* color */
   min-width: 300px;
   border-radius: var(--radius-lg);
   /* box-shadow: 0 4px 6px rgba(0,0,0,.35); */
@@ -501,7 +517,8 @@ footer a:hover {
 
 .topnav a.active {
   /* background-color: #04AA6D; */
-  color: white;
+  color: var(--color-primary);
+  /* color */
 }
 
 .socials {
@@ -548,3 +565,8 @@ footer a:hover {
   .project-card { min-width: 0; padding: 1rem; }
   body .designs .project-card:nth-child(even) .card-text { order: 0; }
 }
+.topnav a.active { color: var(--color-primary); }
+.topnav a.active:hover { color: var(--color-neutral); }
+.project-card a { color: var(--color-secondary); }
+.project-card a:hover { color: var(--color-primary); }
+.socials { grid-template-columns: 1fr 1fr; }
