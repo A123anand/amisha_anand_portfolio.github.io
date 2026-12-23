@@ -2,7 +2,7 @@
 :root {
 /* Color Palette - 5 Core Colors */
 --color-primary: #29006b;     /* Main text color */
---color-background: color-mix(in srgb, var(--color-neutral) 10%, white);
+--color-background: color-mix(in srgb, var(--color-neutral) 15%, white);
 --color-neutral: #bc5812;  
 --color-secondary: #5d2d37;   
 /*--color-accent: #7372ADE7;     Neutral Text and Background */

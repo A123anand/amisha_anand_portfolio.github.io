@@ -5,10 +5,12 @@ const photos = [
   "pics/P4.JPG",
   "pics/P3.JPG",
   "pics/P5.JPG",
+  "IMG_2961.jpeg",
   "pics/P1.JPG",
   "pics/P6.JPG",
   "pics/p7.JPG",
   "IMG_0103.jpeg"
+
 ];
 
 
