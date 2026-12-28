@@ -547,7 +547,7 @@ footer a:hover {
 
 .socials {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, 2fr);
   max-width: 1000px;
   margin: 0 auto;
   padding: 0 1rem;
@@ -593,7 +593,7 @@ footer a:hover {
 .topnav a.active:hover { color: var(--color-neutral); }
 .project-card a { color: var(--color-secondary); }
 .project-card a:hover { color: var(--color-primary); }
-.socials { grid-template-columns: 1fr 1fr; }
+/* .socials { grid-template-columns: 1fr 1fr; } */
 body > .project-card {
   max-width: 1000px;
   margin: 2rem auto;
