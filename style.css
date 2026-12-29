@@ -608,3 +608,34 @@ body > .project-card {
     0 0 20px var(--color-highlight),
 
 } */
+ 
+/* Phone spacing fix */
+@media (max-width: 700px) {
+  /* clouds: two equal columns that fit the screen */
+  .homepage .cloud-gridI {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem 0.75rem;
+    padding: 0;
+    margin-top: 1.5rem;
+  }
+  .cloud-gridI .overlay-text {
+    font-size: clamp(1rem, 5vw, 1.5rem);
+    letter-spacing: 0.04em;
+    padding: 0;
+  }
+
+  /* footer: line both sections up and space out the links */
+  .contact { gap: 1.5rem; }
+  .contact h2 { margin-bottom: 0.5rem; }
+  .socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  .socials h2 { flex-basis: 100%; margin-bottom: 0; }
+  .socials a { margin-bottom: 0; }
+  .contact + p { margin-top: 2rem; }
+}
